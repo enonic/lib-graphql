@@ -1,7 +1,7 @@
 [versions]
 enonic-defaults = "2.1.7"
 graphql-java = "26.2"
-graphql-java-extended-scalars = "24.0"
+graphql-java-extended-scalars = "24.1"
 junit = "6.1.3"
 mockito = "5.24.0"
 node-gradle = "7.1.0"
