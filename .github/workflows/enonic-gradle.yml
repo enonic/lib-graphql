@@ -22,7 +22,6 @@ jobs:
           npmPublish: true
           releaseBranch: |
             3.x
-            master
 
   release:
     runs-on: ubuntu-latest
