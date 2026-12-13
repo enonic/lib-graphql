@@ -22,7 +22,7 @@ xp {
 repositories {
     mavenLocal()
     mavenCentral()
-    xp.enonicRepo("dev")
+    xp.enonicRepo()
 }
 
 dependencies {
