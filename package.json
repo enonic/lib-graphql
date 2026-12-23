@@ -23,7 +23,7 @@
         "cross-env": "~10.1.0",
         "esbuild": "~0.28.2",
         "husky": "~9.1.7",
-        "typescript": "~7.0.2"
+        "typescript": "~7.1.2"
     },
     "engines": {
         "node": ">= 24.19.0",
